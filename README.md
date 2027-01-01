@@ -70,14 +70,6 @@ An experimental learning platform exploring guided activities, motion detection,
 
 ## 🧰 Tech Stack & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,postgres,git,github,vscode&theme=dark" alt="Python, FastAPI, SQLite, PostgreSQL, Git, GitHub, and VS Code" />
-</p>
-
-**Currently learning:** Python · SQL · SQLite · REST APIs · Git/GitHub · Backend fundamentals
-
-## 📊 GitHub Overview
-
 <div width="5%" height=5%>
   <h1>Languages & Markup</h1>
   <img src="https://www.pngfind.com/pngs/m/280-2802676_c-language-global-or-external-variables-with-examples.png" alt="C"> &nbsp;&nbsp;&nbsp; <img src="" alt="CSS">
@@ -89,6 +81,10 @@ An experimental learning platform exploring guided activities, motion detection,
   <h1>Others</h1>
 
 </div>
+
+## 📊 GitHub Overview
+
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=bhaveshnerkar&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
