@@ -23,7 +23,7 @@
 <tr>
 <td width="70%" valign="top">
 
-### Shadily, Here's a final-year Computer Engineering student focused on backend development.
+### Bhavesh, Here's a Computer Engineering student focused on development of systems.
 
 I enjoy building scalable, production-ready APIs with Python and continuously improving my understanding of real-world backend systems.
 
