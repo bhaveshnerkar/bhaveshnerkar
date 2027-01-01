@@ -75,18 +75,22 @@ An experimental learning platform exploring guided activities, motion detection,
   <img src="https://www.pngfind.com/pngs/m/280-2802676_c-language-global-or-external-variables-with-examples.png" alt="C"  width="5%" height="5%">
   &nbsp;&nbsp;&nbsp; 
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd5pI-fCm6-f8MgCYixEFDONoL3XscHaRT82gWy7W-a0F0j5B6i2v02eU&s=10" alt="CSS"  width="5%" height="5%">
-   <br>
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPJ8-ROMTT7yBkMQJzTHsZiSEH0O_fJXZTCCCBRHtqOVUzvMdBM0xe4ng&s=10" alt="Java" width="5%" height="5%"/>
-  &nbsp;&nbsp;&nbsp; 
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHt8WJde09z9CzE9VVEu_HPI1H6OtwQCs-GeL7cwiLCGnGlsXdBQAm0e6a&s=10" alt="Python"  width="5%" height="5%" /> 
-   <br>
+  &nbsp;&nbsp;&nbsp;
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3OCUDzXou-A3qhGbY5k4zzIMDWTPiROOQC25hW6ypYdw6G8Cu_UATYao&s=10" alt="JS" width="5%" height="5%" />
   &nbsp;&nbsp;&nbsp; 
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZGeibGPBFX19abuzrZ94IHEZJxT1NnuXWPjZ7iQyixVH4UH8Gvope5bU&s=10" alt="Django" width="5%" height="5%" />
    <br>
+   <br>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPJ8-ROMTT7yBkMQJzTHsZiSEH0O_fJXZTCCCBRHtqOVUzvMdBM0xe4ng&s=10" alt="Java" width="5%" height="5%"/>
+  &nbsp;&nbsp;&nbsp; 
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHt8WJde09z9CzE9VVEu_HPI1H6OtwQCs-GeL7cwiLCGnGlsXdBQAm0e6a&s=10" alt="Python"  width="5%" height="5%" /> 
+  &nbsp;&nbsp;&nbsp;
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcky6Jb8gCMBE-hGd18Hr-n8m-IvmrJptR63CFEuuZY0BXA0KBadXQgdA&s=10" alt="HTML" width="5%" height="5%" />
   &nbsp;&nbsp;&nbsp;
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawFIh2JDrslugmb6TzqsPyDzt_qXUEVhYI96t6oKBvZyzZqwskSZtSdj7&s=10" alt="SQLite" width="5%" height="5%" />
+   <br>
+  
+  
  
   <h1>Developer Tools</h1>
   
