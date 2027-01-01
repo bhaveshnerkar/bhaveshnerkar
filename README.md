@@ -1,5 +1,5 @@
 <div align="center">
-<img src="image/title.jpg">
+<img src="image/title.jpg" style="width=100%">
 <h1>Bhavesh Nerkar</h1>
 
 ### CSE (Data Science) Student · Python Learner · Builder in Progress
