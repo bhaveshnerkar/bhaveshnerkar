@@ -1,5 +1,5 @@
 <div align="center" >
-<img src="image/title.jpg" width="100%" height="70%"/>
+<img src="image/title.jpg" width="100%" height="50%"/>
   <h1>✨ Bhavesh Nerkar ✨</h1>
 </div>
 
