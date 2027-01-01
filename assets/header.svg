@@ -8,7 +8,7 @@
         font-family="Arial"
         font-size="24"
         font-weight="bold">
-    Backend Developer
+    Developer 🧙🏻‍♂️
   </text>
 
   <text x="450" y="145"
@@ -16,7 +16,7 @@
         fill="#c4b5fd"
         font-family="monospace"
         font-size="28">
-    Just Code Night
+    Think twice, Code once
   </text>
 
   <text x="450" y="205"
@@ -24,6 +24,6 @@
         fill="#a1a1aa"
         font-family="Arial"
         font-size="17">
-    Building reliable backend systems with clean architecture and scalable solutions.
+    Building reliable systems with clean architecture and scalable solutions.
   </text>
 </svg>
