@@ -3,34 +3,10 @@
   <h1>✨ Bhavesh Nerkar ✨</h1>
 </div>
 
-<svg width="900" height="280" viewBox="0 0 900 280" xmlns="http://www.w3.org/2000/svg">
-  <rect width="900" height="280" fill="#11111b"/>
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Backend Developer Banner">
+</p>
 
-  <text x="450" y="75"
-        text-anchor="middle"
-        fill="#e5e7eb"
-        font-family="Arial"
-        font-size="24"
-        font-weight="bold">
-    Developer 🧙🏻‍♂️
-  </text>
-
-  <text x="450" y="145"
-        text-anchor="middle"
-        fill="#c4b5fd"
-        font-family="monospace"
-        font-size="28">
-    Think twice, Code once
-  </text>
-
-  <text x="450" y="205"
-        text-anchor="middle"
-        fill="#a1a1aa"
-        font-family="Arial"
-        font-size="17">
-    Building reliable systems with clean architecture and scalable solutions.
-  </text>
-</svg>
 
 <!--[![GitHub](https://img.shields.io/badge/GitHub-bhaveshnerkar-181717?style=for-the-badge&logo=github)](https://github.com/bhaveshnerkar)
 [![Projects](https://img.shields.io/badge/Focus-Real%20Projects-7C3AED?style=for-the-badge&logo=rocket)](#-projects)
