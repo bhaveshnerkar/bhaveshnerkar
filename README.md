@@ -34,7 +34,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 </td>
 <td width="30%" align="center" valign="middle">
 
-<img src="assets/profile.png" width="200px" alt="Profile image">
+<img src="image/BECOME OBSESSED_ WORK HARDER_.jpg" width="200px" alt="Profile image">
 
 </td>
 </tr>
