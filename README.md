@@ -4,8 +4,8 @@
 
 ### Developer 🧙🏻‍♂️
 <br>
-Think twice, code once.
-<br>
+## Think twice, code once.
+<br><br>
 Learning by building useful things, one project at a time.
 
 [![GitHub](https://img.shields.io/badge/GitHub-bhaveshnerkar-181717?style=for-the-badge&logo=github)](https://github.com/bhaveshnerkar)
