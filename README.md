@@ -16,6 +16,7 @@ Learning by building useful things, one project at a time.
 
 ---
 <div  align="center>
+  
 <h1>👨‍💻 About Me</h1"> 
 
 <table>
