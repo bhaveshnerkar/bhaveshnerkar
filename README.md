@@ -15,14 +15,31 @@ Learning by building useful things, one project at a time.
 </div>
 
 ---
-<div align="center">
-<h1>👨‍💻 About Me</h1> 
+<div >
+<h1>👨‍💻 About Me</h1 align="center"> 
 
-- 🎓 I'm a Computer Science and Engineering student specializing in Data Science.
-- 🐍 Currently strengthening my Python fundamentals and learning SQL, databases, and backend development.
-- 🏗️ I learn best by turning concepts into small, working projects.
-- 🤝 Interested in collaborating, learning from other developers, and finding beginner-friendly opportunities.
-- 🎯 My goal: build practical software, improve consistently, and become a dependable developer.
+<table>
+<tr>
+<td width="70%" valign="top">
+
+### Shadily, Here's a final-year Computer Engineering student focused on backend development.
+
+I enjoy building scalable, production-ready APIs with Python and continuously improving my understanding of real-world backend systems.
+
+Currently, I'm learning FastAPI, PostgreSQL, SQLAlchemy, Docker, and Redis, while sharpening my problem-solving skills through Data Structures & Algorithms.
+
+My goal is simple: write clean code, build reliable software, and grow into a software engineer who creates systems that last.
+
+</td>
+<td width="30%" align="center" valign="middle">
+
+<img src="assets/profile.png" width="200px" alt="Profile image">
+
+</td>
+</tr>
+</table>
+
+
 </div>
 ## 🔭 What I'm Working On
 
