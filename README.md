@@ -47,7 +47,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
   
 
 
-## 🔭 What I'm Working On
+<!--## 🔭 What I'm Working On
 
 ### 🏫 [CampusHub](https://github.com/bhaveshnerkar/Campus-Hub)
 A collaborative campus platform intended to help students access academic resources and connect through study groups.
@@ -66,7 +66,7 @@ A smart-farming project concept focused on making crop and agricultural informat
 ### 🧪 [SpaceAssist](https://github.com/bhaveshnerkar/SpaceAssist)
 An experimental learning platform exploring guided activities, motion detection, and feedback with computer vision.
 
-> These projects are at different stages. I'm learning, improving, and documenting progress as I go.
+> These projects are at different stages. I'm learning, improving, and documenting progress as I go.-->
 
 ## 🧰 Tech Stack & Tools
 
@@ -78,10 +78,17 @@ An experimental learning platform exploring guided activities, motion detection,
 
 ## 📊 GitHub Overview
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bhaveshnerkar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats for bhaveshnerkar" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhaveshnerkar&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</p>
+<div width="5%" height=5%>
+  <h1>Languages & Markup</h1>
+  <img src="https://www.pngfind.com/pngs/m/280-2802676_c-language-global-or-external-variables-with-examples.png" alt="C"> &nbsp;&nbsp;&nbsp; <img src="" alt="CSS">
+  <img src="" alt="Java"> &nbsp;&nbsp;&nbsp; <img src="" alt="Python">
+  <img src="" alt="JS"> &nbsp;&nbsp;&nbsp; <img src="" alt="Django">
+  <img src="" alt="HTML"> &nbsp;&nbsp;&nbsp; <img src="" alt="SQLite">
+  <h1>Developer Tools</h1>
+  
+  <h1>Others</h1>
+
+</div>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=bhaveshnerkar&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
