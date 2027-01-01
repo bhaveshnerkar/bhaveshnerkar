@@ -106,11 +106,11 @@ An experimental learning platform exploring guided activities, motion detection,
   &nbsp;&nbsp;&nbsp; 
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGBE5QOWuhcEZF5pXCkN6i3lJVLoNOqk8e0iZYpxHvoVQ7UVQgAqXZ0FUh&s=10" alt="Powershell"  width="5%" height="5%" /> 
   &nbsp;&nbsp;&nbsp;
-  <img src="https://w7.pngwing.com/pngs/968/991/png-transparent-google-colab-logo-tech-companies.png" alt="Colabs" width="5%" height="6%" />
+  <img src="https://w7.pngwing.com/pngs/968/991/png-transparent-google-colab-logo-tech-companies.png" alt="Colabs" width="6%" height="6%" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp1GKRFfAhbgWnE7DyfeCrb7DzhDu_8tZ8FdscnaoKQYRlRCyAcQ8CB6c&s=10" alt="jupyter notebook" width="5%" height="6%" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp1GKRFfAhbgWnE7DyfeCrb7DzhDu_8tZ8FdscnaoKQYRlRCyAcQ8CB6c&s=10" alt="jupyter notebook" width="6%" height="6%" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNiP-iPibNwuSbNEumlOgmRv5me-4RzGgGf8mbA9mLIQ&s=10" alt="Netlogo" width="5%" height="7%" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNiP-iPibNwuSbNEumlOgmRv5me-4RzGgGf8mbA9mLIQ&s=10" alt="Netlogo" width="7%" height="7%" />
    <br>
   <!--------------------------------------------------------------------->
   <h1>Others</h1>
