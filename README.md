@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" colour="black">
 <img src="image/title.jpg" width="100%"/>
   <h1>✨ Bhavesh Nerkar ✨</h1>
 
@@ -8,9 +8,9 @@ Think twice, code once.
 <br><br>
 Learning by building useful things, one project at a time.
 
-[![GitHub](https://img.shields.io/badge/GitHub-bhaveshnerkar-181717?style=for-the-badge&logo=github)](https://github.com/bhaveshnerkar)
+<!--[![GitHub](https://img.shields.io/badge/GitHub-bhaveshnerkar-181717?style=for-the-badge&logo=github)](https://github.com/bhaveshnerkar)
 [![Projects](https://img.shields.io/badge/Focus-Real%20Projects-7C3AED?style=for-the-badge&logo=rocket)](#-projects)
-[![Learning](https://img.shields.io/badge/Learning-Python%20%26%20Backend-3776AB?style=for-the-badge&logo=python&logoColor=white)](#-currently-learning)
+[![Learning](https://img.shields.io/badge/Learning-Python%20%26%20Backend-3776AB?style=for-the-badge&logo=python&logoColor=white)](#-currently-learning)-->
 
 </div>
 
