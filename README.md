@@ -32,18 +32,19 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 </td>
 </tr>
 </table>
-</div>
+</div >
+
+<div align="center">
 <a href="https://github.com/bhaveshnerkar"><img src="image/git.png" alt="Git-Hub" width="5%" height="5%"></a>
-@bhveshnerkar
 <br>
-<a href="https://www.linkedin.com/in/bhavesh-nerkar-8537782b2/"><img src="image/li.png" alt="Linkedin" width="10%" height="10%">Bhavesh Nerkar</a>
+<a href="https://www.linkedin.com/in/bhavesh-nerkar-8537782b2/"><img src="image/li.png" alt="Linkedin" width="5%" height="5%"></a>
 <br>
-<a href="mailto:nerkarbhavesh23@gmail.com"><img src="image/mail.jpg" alt="mail" width="10%" height="10%">nerkarbhavesh23@gmail.com</a>
-
-
-<div>
-  
+<a href="mailto:nerkarbhavesh23@gmail.com"><img src="image/mail.jpg" alt="mail" width="5%" height="5%"></a>
 </div>
+
+
+  
+
 
 ## 🔭 What I'm Working On
 
