@@ -4,7 +4,7 @@
 </div>
 
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Backend Developer Banner">
+  <img src="assets/header.svg" width="100%" alt="...">
 </p>
 
 
