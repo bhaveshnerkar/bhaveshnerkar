@@ -32,7 +32,7 @@ Currently, I'm learning FastAPI, PostgreSQL, SQLAlchemy, Docker, and Redis, whil
 My goal is simple: write clean code, build reliable software, and grow into a software engineer who creates systems that last.
 
 </td>
-<td width="30%" align="center" valign="middle">
+<td width="50%" align="center" valign="middle">
 
 <img src="image/BECOME OBSESSED_ WORK HARDER_.jpg" width="200px" alt="Profile image">
 
