@@ -16,7 +16,7 @@ Learning by building useful things, one project at a time.
 
 ---
 <div align="center">
-## 👨‍💻 About Me
+<h1>👨‍💻 About Me</h1> 
 
 - 🎓 I'm a Computer Science and Engineering student specializing in Data Science.
 - 🐍 Currently strengthening my Python fundamentals and learning SQL, databases, and backend development.
