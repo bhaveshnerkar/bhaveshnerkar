@@ -1,6 +1,6 @@
 <div align="center" >
 <img src="image/title.jpg" width="100%"/>
-  <h1>✨ Bhavesh Nerkar ✨</h1>
+  <h1>|✨ Bhavesh Nerkar ✨|</h1>
 </div>
 
 <p align="center">
