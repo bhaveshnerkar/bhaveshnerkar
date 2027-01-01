@@ -72,9 +72,9 @@ An experimental learning platform exploring guided activities, motion detection,
 
 <div >
   <h1>Languages & Markup</h1>
-  <img src="https://www.pngfind.com/pngs/m/280-2802676_c-language-global-or-external-variables-with-examples.png" alt="C">
+  <img src="https://www.pngfind.com/pngs/m/280-2802676_c-language-global-or-external-variables-with-examples.png" alt="C"  width="5%" height="5%">
   &nbsp;&nbsp;&nbsp; 
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd5pI-fCm6-f8MgCYixEFDONoL3XscHaRT82gWy7W-a0F0j5B6i2v02eU&s=10" alt="CSS">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd5pI-fCm6-f8MgCYixEFDONoL3XscHaRT82gWy7W-a0F0j5B6i2v02eU&s=10" alt="CSS"  width="5%" height="5%">
    <br>
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPJ8-ROMTT7yBkMQJzTHsZiSEH0O_fJXZTCCCBRHtqOVUzvMdBM0xe4ng&s=10" alt="Java" width="5%" height="5%"/>
   &nbsp;&nbsp;&nbsp; 
