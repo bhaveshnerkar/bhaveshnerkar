@@ -1,9 +1,8 @@
 <div align="center">
 <img src="image/title.jpg" width="100%"/>
-<h2>  Hii👋🏻 </h2>
-  <h1>Bhavesh Nerkar</h1>
+  <h1>✨ Bhavesh Nerkar ✨</h1>
 
-### CSE (Data Science) Student · Python Learner · Builder in Progress
+### Developer 🧙🏻‍♂️
 
 *Learning by building useful things, one project at a time.*
 
