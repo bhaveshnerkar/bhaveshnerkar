@@ -4,7 +4,7 @@
 
 ### Developer 🧙🏻‍♂️
 <br>
-### Think twice, code once.
+Think twice, code once.
 <br><br>
 Learning by building useful things, one project at a time.
 
