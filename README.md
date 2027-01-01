@@ -3,7 +3,9 @@
   <h1>✨ Bhavesh Nerkar ✨</h1>
 </div>
 
-
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Backend Developer Banner">
+</p>
 
 
 <!--[![GitHub](https://img.shields.io/badge/GitHub-bhaveshnerkar-181717?style=for-the-badge&logo=github)](https://github.com/bhaveshnerkar)
