@@ -2,7 +2,8 @@
 <img src="image/title.jpg" width="100%"/>
   <h1>✨ Bhavesh Nerkar ✨</h1>
 
-###Developer 🧙🏻‍♂️
+### Developer 🧙🏻‍♂️
+<br>
 Think twice, code once.
 <br>
 Learning by building useful things, one project at a time.
