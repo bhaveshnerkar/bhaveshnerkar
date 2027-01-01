@@ -8,13 +8,6 @@
 </p>
 
 
-<!--[![GitHub](https://img.shields.io/badge/GitHub-bhaveshnerkar-181717?style=for-the-badge&logo=github)](https://github.com/bhaveshnerkar)
-[![Projects](https://img.shields.io/badge/Focus-Real%20Projects-7C3AED?style=for-the-badge&logo=rocket)](#-projects)
-[![Learning](https://img.shields.io/badge/Learning-Python%20%26%20Backend-3776AB?style=for-the-badge&logo=python&logoColor=white)](#-currently-learning)-->
-
-
-
----
 <div  align="center" >
   
 <h1>👨‍💻 About Me</h1> 
@@ -39,9 +32,16 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 </td>
 </tr>
 </table>
-
-
 </div>
+<a href="https://github.com/bhaveshnerkar"><img src="" alt="Git-Hub"></a>
+<a href=""><img src="" alt="Linkedin"></a>
+<a href=""><img src="" alt="mail"></a>
+
+
+<div>
+  
+</div>
+
 ## 🔭 What I'm Working On
 
 ### 🏫 [CampusHub](https://github.com/bhaveshnerkar/Campus-Hub)
