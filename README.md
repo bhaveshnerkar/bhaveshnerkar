@@ -114,6 +114,14 @@ An experimental learning platform exploring guided activities, motion detection,
    <br>
   <!--------------------------------------------------------------------->
   <h1>Others</h1>
+   <img src="https://static.vecteezy.com/system/resources/thumbnails/067/142/661/small_2x/adobe-photoshop-cc-icon-app-logo-editable-transparent-background-social-media-design-for-digital-download-free-png.png" alt="Photoshop"  width="5%" height="5%">
+  &nbsp;&nbsp;&nbsp; 
+  <img src="https://static.vecteezy.com/system/resources/thumbnails/056/850/847/small_2x/canva-app-logo-on-a-transparent-background-free-png.png" alt="Canva"  width="5%" height="5%">
+ <br>
+  <img src="https://cdn3d.iconscout.com/3d/free/thumb/free-davinci-resolve-3d-icon-png-download-15184666.png" alt="Davinci Resolve" width="5%" height="5%" />
+  &nbsp;&nbsp;&nbsp; 
+  <img src="https://static.vecteezy.com/system/resources/thumbnails/048/759/325/small_2x/capcut-transparent-icon-free-png.png" alt="Capcut" width="5%" height="5%" />
+   <br>
 
 </div>
 
