@@ -1,4 +1,4 @@
-<div align="center" colour="black">
+<div align="center" >
 <img src="image/title.jpg" width="100%"/>
   <h1>✨ Bhavesh Nerkar ✨</h1>
 
@@ -15,7 +15,7 @@ Learning by building useful things, one project at a time.
 </div>
 
 ---
-
+<div align="center">
 ## 👨‍💻 About Me
 
 - 🎓 I'm a Computer Science and Engineering student specializing in Data Science.
@@ -23,7 +23,7 @@ Learning by building useful things, one project at a time.
 - 🏗️ I learn best by turning concepts into small, working projects.
 - 🤝 Interested in collaborating, learning from other developers, and finding beginner-friendly opportunities.
 - 🎯 My goal: build practical software, improve consistently, and become a dependable developer.
-
+</div>
 ## 🔭 What I'm Working On
 
 ### 🏫 [CampusHub](https://github.com/bhaveshnerkar/Campus-Hub)
