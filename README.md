@@ -3,7 +3,7 @@
   <h1>✨ Bhavesh Nerkar ✨</h1>
 
 ### Developer 🧙🏻‍♂️
-
+##Think twice, code once.
 *Learning by building useful things, one project at a time.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-bhaveshnerkar-181717?style=for-the-badge&logo=github)](https://github.com/bhaveshnerkar)
