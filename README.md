@@ -71,7 +71,7 @@ An experimental learning platform exploring guided activities, motion detection,
 
 <h1><b>🛠️ Tech Stack</b></h1>
 <div >
-  <h1>Languages & Markup</h1>
+  <h3>Languages & Markup</h3>
   <img src="https://www.pngfind.com/pngs/m/280-2802676_c-language-global-or-external-variables-with-examples.png" alt="C"  width="5%" height="5%">
   &nbsp;&nbsp;&nbsp; 
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd5pI-fCm6-f8MgCYixEFDONoL3XscHaRT82gWy7W-a0F0j5B6i2v02eU&s=10" alt="CSS"  width="5%" height="5%">
@@ -90,7 +90,7 @@ An experimental learning platform exploring guided activities, motion detection,
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawFIh2JDrslugmb6TzqsPyDzt_qXUEVhYI96t6oKBvZyzZqwskSZtSdj7&s=10" alt="SQLite" width="5%" height="5%" />
    <br>
   <!--------------------------------------------------->
-  <h1>Developer Tools</h1>
+  <h3>Developer Tools</h3>
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD4En8qkOpLW4JlhO5-Sv-u8j7vWlPdFmeMFglwpgNVw&s" alt="Git"  width="5%" height="5%">
   &nbsp;&nbsp;&nbsp; 
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-3p1cuPUnRsOPa906ghyeiXVCH2usAq_GRnF_2bKtcQ&s" alt="Github"  width="5%" height="5%">
@@ -113,7 +113,7 @@ An experimental learning platform exploring guided activities, motion detection,
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNiP-iPibNwuSbNEumlOgmRv5me-4RzGgGf8mbA9mLIQ&s=10" alt="Netlogo" width="7%" height="7%" />
    <br>
   <!--------------------------------------------------------------------->
-  <h1>Others</h1>
+  <h3>Others</h3>
    <img src="https://static.vecteezy.com/system/resources/thumbnails/067/142/661/small_2x/adobe-photoshop-cc-icon-app-logo-editable-transparent-background-social-media-design-for-digital-download-free-png.png" alt="Photoshop"  width="7%" height="5%">
   &nbsp;&nbsp;&nbsp; 
   <img src="https://static.vecteezy.com/system/resources/thumbnails/056/850/847/small_2x/canva-app-logo-on-a-transparent-background-free-png.png" alt="Canva"  width="6%" height="5%">
