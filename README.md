@@ -27,7 +27,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 </td>
 <td width="50%" align="center" valign="middle">
 
-<img src="image/BECOME OBSESSED_ WORK HARDER_.jpg" width="100%" alt="Profile image">
+<img src="image/BECOME OBSESSED_ WORK HARDER_.jpg" width="80%" alt="Profile image">
 
 </td>
 </tr>
