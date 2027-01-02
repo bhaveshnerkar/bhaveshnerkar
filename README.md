@@ -1,10 +1,6 @@
-<table  >
-  <tr>
-<td>
+
 <img src="image/title.jpg" width="100%" />
-</td>
-</tr>
-</table>
+
   <h1 align="center">✨ Bhavesh Nerkar ✨</h1>
 
 
