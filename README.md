@@ -1,4 +1,4 @@
-<table width="20%">
+<table width="20%" height="50%">
   <tr>
 <td>
 <img src="image/title.jpg" width="100%" height="50%"/>
