@@ -44,31 +44,6 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 </div>
 
 
-  
-
-
-<!--## 🔭 What I'm Working On
-
-### 🏫 [CampusHub](https://github.com/bhaveshnerkar/Campus-Hub)
-A collaborative campus platform intended to help students access academic resources and connect through study groups.
-
-**Current focus:** understanding the backend setup and progressing through beginner-friendly backend tasks.
-
-### 💰 Personal Finance Dashboard
-A Python learning project for tracking income, expenses, and balance, with SQLite database integration as the next learning step.
-
-### 🧾 [Expense Tracker](https://github.com/bhaveshnerkar/Expense-Tracker)
-A beginner Python project for adding expenses, viewing entries, and calculating total spending. Built while practicing lists, dictionaries, loops, and input validation.
-
-### 🌱 [AgroNova](https://github.com/bhaveshnerkar/AgroNova-0.1)
-A smart-farming project concept focused on making crop and agricultural information more accessible to farmers.
-
-### 🧪 [SpaceAssist](https://github.com/bhaveshnerkar/SpaceAssist)
-An experimental learning platform exploring guided activities, motion detection, and feedback with computer vision.
-
-> These projects are at different stages. I'm learning, improving, and documenting progress as I go.-->
-
-
 <h1><b>🛠️ Tech Stack</b></h1>
 <div >
   <h3>Languages & Markup</h3>
@@ -130,15 +105,15 @@ An experimental learning platform exploring guided activities, motion detection,
 
 ## 📊 GitHub Overview
 <div>
-  <a></a><img src="image/Expense Tracker.png" alt="Expense Tracker" width="20%" /></a>
+  <a href="https://github.com/bhaveshnerkar/Expense-Tracker" ></a><img src="image/Expense Tracker.png" alt="Expense Tracker" width="20%" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a><img src="image/Personal-finace.png" alt="Personal Finance" width="20%" /></a>
+  <a href="https://github.com/bhaveshnerkar/Personal-Finance" ><img src="image/Personal-finace.png" alt="Personal Finance" width="20%" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a><img src="image/To-Do-Task-Manager.png" alt="To do manager" width="20%" /></a>
+  <a href="https://github.com/bhaveshnerkar/To-Do-Task-Manager" ><img src="image/To-Do-Task-Manager.png" alt="To do manager" width="20%" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a><img src="image/Number_Guess_Play.png" alt="Number Guess Play" width="20%" /></a>
+  <a href="https://github.com/bhaveshnerkar/Number_Guess_Play" ><img src="image/Number_Guess_Play.png" alt="Number Guess Play" width="20%" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a><img src="image/AgroNova.png" alt="agronova" width="20%" /></a>
+  <a href="https://github.com/bhaveshnerkar/AgroNova" ><img src="image/AgroNova.png" alt="agronova" width="20%" /></a>
   
 </div>
 
