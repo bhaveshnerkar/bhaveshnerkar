@@ -117,9 +117,5 @@ My goal is simple: write clean code, build reliable software, and grow into a so
   
 </div>
 
-
-
-
-- 
-[<img align="right" alt="🦑" src=abc.png>](#)
+[<img align="right" alt="🦑" src="https://i.pinimg.com/736x/1b/96/24/1b9624129039dd502b1e068a6ee37cfd.jpg">](#)
 
