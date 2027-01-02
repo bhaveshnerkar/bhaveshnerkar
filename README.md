@@ -129,34 +129,22 @@ An experimental learning platform exploring guided activities, motion detection,
 </div>
 
 ## 📊 GitHub Overview
+<div>
+  <a></a><img src="image/Expense Tracker.png" alt="Expense Tracker" width="20%" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a><img src="image/Personal-finace.png" alt="Personal Finance" width="20%" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a><img src="image/To-Do-Task-Manager.png" alt="To do manager" width="20%" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a><img src="image/Number_Guess_Play.png" alt="Number Guess Play" width="20%" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a><img src="image/AgroNova.png" alt="agronova" width="20%" /></a>
+  
+</div>
 
 
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=bhaveshnerkar&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
 
-## 🧊 3D Contribution Calendar
-
-This is generated automatically by **Lowlighter Metrics** through GitHub Actions. The first run may take a few minutes.
-
-<p align="center">
-  <img src="./github-metrics.svg" alt="GitHub metrics including the isometric contribution calendar" width="100%" />
-</p>
-
-## 🌸 Anime Corner
-
-Anime is one of my interests outside coding. If you use AniList, add your AniList username to the workflow to show your anime favorites and characters here.
-
-<p align="center">
-  <img src="./metrics.anilist.svg" alt="Anime favorites and characters from AniList" width="100%" />
-</p>
-
-*Don't use AniList? You can remove this section and the AniList workflow step.*
-
-## 🤝 Let's Connect
-
-- GitHub: [@bhaveshnerkar](https://github.com/bhaveshnerkar)
 - 
 [<img align="right" alt="🦑" src=abc.png>](#)
 
