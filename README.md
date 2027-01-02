@@ -47,7 +47,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 
 <h1><b>🛠️ Tech Stack</b></h1>
 <div >
-  <h3><ul>Languages & Markup</ul></h3>
+  <h3><ins>Languages & Markup</ins></h3>
   
   <img src="https://www.pngfind.com/pngs/m/280-2802676_c-language-global-or-external-variables-with-examples.png" alt="C"  width="5%" height="5%">
   &nbsp;&nbsp;&nbsp; 
@@ -66,7 +66,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawFIh2JDrslugmb6TzqsPyDzt_qXUEVhYI96t6oKBvZyzZqwskSZtSdj7&s=10" alt="SQLite" width="5%" height="5%" />
 
   <!--------------------------------------------------->
-  <h3><ul>Developer Tools</ul></h3>
+  <h3><ins>Developer Tools</ins></h3>
 
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD4En8qkOpLW4JlhO5-Sv-u8j7vWlPdFmeMFglwpgNVw&s" alt="Git"  width="5%" height="5%">
   &nbsp;&nbsp;&nbsp; 
@@ -89,7 +89,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNiP-iPibNwuSbNEumlOgmRv5me-4RzGgGf8mbA9mLIQ&s=10" alt="Netlogo" width="7%" height="7%" />
    
   <!--------------------------------------------------------------------->
-  <h3><ul>Others</ul></h3>
+  <h3><ins>Others</ins></h3>
   
    <img src="https://static.vecteezy.com/system/resources/thumbnails/067/142/661/small_2x/adobe-photoshop-cc-icon-app-logo-editable-transparent-background-social-media-design-for-digital-download-free-png.png" alt="Photoshop"  width="7%" height="5%">
   &nbsp;&nbsp;&nbsp; 
