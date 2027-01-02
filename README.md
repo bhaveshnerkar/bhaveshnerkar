@@ -1,5 +1,5 @@
 
-<img src="image/title.jpg" width="100%" />
+<img src="https://pbs1.er2imgs.com/removetx/2027-01-02/output/pred_8a0dafe62be447378264750291e12c7c.png?OSSAccessKeyId=LTAI5t8ngst4j3N7cFamoPeM&Expires=1798984880&Signature=i9MFRon%2FsP5qWWz7zQ6ddwqU1gI%3D" width="100%" />
 
   <h1 align="center">✨ Bhavesh Nerkar ✨</h1>
 
