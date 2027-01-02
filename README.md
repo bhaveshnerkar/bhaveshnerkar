@@ -4,9 +4,9 @@
  <!-- <h1 align="center">✨ Bhavesh Nerkar ✨</h1> -->
 
 
-<!--<p align="center">
+<p align="center">
   <img src="assets/header.svg" width="100%" alt="Backend Developer Banner">
-</p>-->
+</p>
 
 
 <div  align="center" >
