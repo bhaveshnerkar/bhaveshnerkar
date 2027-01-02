@@ -118,5 +118,5 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 </div>
 
 [<img align="right" alt="🦑" src="https://temp.bria.ai/9c4d61bbc940/17561eaa9738419ab4fa3010dc7cb157.png" width="20%"/>](#)
-<img src="https://ghchart.rshah.org/bhaveshnerkar" alt="bhaveshnerkar's Github chart" width="78%" />
+<img src="https://ghchart.rshah.org/bhaveshnerkar" alt="bhaveshnerkar's Github chart" width="79%" />
 
