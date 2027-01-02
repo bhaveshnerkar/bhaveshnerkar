@@ -14,7 +14,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="20%" valign="top">
 
 ### Bhavesh, Here's a Computer Engineering student focused on development of systems.
 
