@@ -1,11 +1,12 @@
 <table width="20%">
   <tr>
-<div align="center" >
+
 <img src="image/title.jpg" width="100%" height="50%"/>
-  <h1>✨ Bhavesh Nerkar ✨</h1>
-</div>
 </tr>
 </table>
+  <h1 align="center">✨ Bhavesh Nerkar ✨</h1>
+
+
 <p align="center">
   <img src="assets/header.svg" width="100%" alt="Backend Developer Banner">
 </p>
