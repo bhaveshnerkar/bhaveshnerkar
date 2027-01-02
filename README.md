@@ -105,7 +105,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 
 ## 📊 GitHub Overview
 <div>
-  <a href="https://github.com/bhaveshnerkar/Expense-Tracker" ></a><img src="image/Expense Tracker.png" alt="Expense Tracker" width="20%" /></a>
+  <a href="https://github.com/bhaveshnerkar/Expense-Tracker" ><img src="image/Expense Tracker.png" alt="Expense Tracker" width="20%" /></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/bhaveshnerkar/Personal-Finance" ><img src="image/Personal-finace.png" alt="Personal Finance" width="20%" /></a>
   &nbsp;&nbsp;&nbsp;
