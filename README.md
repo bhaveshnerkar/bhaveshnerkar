@@ -1,7 +1,7 @@
 <table width="100%" >
   <tr>
 <td>
-<img src="image/title.jpg" width="100%" height="50%"/>
+<img src="image/title.jpg" width="100%" />
 </td>
 </tr>
 </table>
