@@ -56,8 +56,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3OCUDzXou-A3qhGbY5k4zzIMDWTPiROOQC25hW6ypYdw6G8Cu_UATYao&s=10" alt="JS" width="5%" height="5%" />
   &nbsp;&nbsp;&nbsp; 
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZGeibGPBFX19abuzrZ94IHEZJxT1NnuXWPjZ7iQyixVH4UH8Gvope5bU&s=10" alt="Django" width="5%" height="5%" />
-   <br>
-   <br>
+   &nbsp;&nbsp;&nbsp;
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPJ8-ROMTT7yBkMQJzTHsZiSEH0O_fJXZTCCCBRHtqOVUzvMdBM0xe4ng&s=10" alt="Java" width="5%" height="5%"/>
   &nbsp;&nbsp;&nbsp; 
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHt8WJde09z9CzE9VVEu_HPI1H6OtwQCs-GeL7cwiLCGnGlsXdBQAm0e6a&s=10" alt="Python"  width="5%" height="5%" /> 
@@ -78,8 +77,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1EaVZJDec697SZF_NIDWKUQimcSfOmj03gopCYUPhv10ER76tUsHAb-We&s=10" alt="Codeblock" width="5%" height="5%" />
    &nbsp;&nbsp;&nbsp; 
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToxM4rH8wB1Dz4ESmdMivd91Q4enM7C6eWzXaUGnT42Kvskn0WWDv9zII&s=10" alt="Bash" width="5%" height="5%" />
-   <br>
-   <br>
+  &nbsp;&nbsp;&nbsp;
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPFUfowZCvv-n-z6qlWPYV5_OTNyz13x3pFzEoKX2fHw&s=10" alt="CMD " width="5%" height="5%"/>
   &nbsp;&nbsp;&nbsp; 
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGBE5QOWuhcEZF5pXCkN6i3lJVLoNOqk8e0iZYpxHvoVQ7UVQgAqXZ0FUh&s=10" alt="Powershell"  width="5%" height="5%" /> 
@@ -96,7 +94,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
    <img src="https://static.vecteezy.com/system/resources/thumbnails/067/142/661/small_2x/adobe-photoshop-cc-icon-app-logo-editable-transparent-background-social-media-design-for-digital-download-free-png.png" alt="Photoshop"  width="7%" height="5%">
   &nbsp;&nbsp;&nbsp; 
   <img src="https://static.vecteezy.com/system/resources/thumbnails/056/850/847/small_2x/canva-app-logo-on-a-transparent-background-free-png.png" alt="Canva"  width="6%" height="5%">
- <br>
+&nbsp;&nbsp;&nbsp;
   <img src="https://cdn3d.iconscout.com/3d/free/thumb/free-davinci-resolve-3d-icon-png-download-15184666.png" alt="Davinci Resolve" width="6%" height="5%" />
   &nbsp;&nbsp;&nbsp; 
   <img src="https://static.vecteezy.com/system/resources/thumbnails/048/759/325/small_2x/capcut-transparent-icon-free-png.png" alt="Capcut" width="7%" height="5%" />
